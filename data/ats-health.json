@@ -21,33 +21,33 @@
   },
   "greenhouse:elastic": {
     "board": "greenhouse:elastic",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 205,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 223,
     "lastJobCount": 329,
-    "avgJobs": 323
+    "avgJobs": 325
   },
   "greenhouse:stripe": {
     "board": "greenhouse:stripe",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 174,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 202,
     "lastJobCount": 731,
-    "avgJobs": 737
+    "avgJobs": 735
   },
   "greenhouse:coinbase": {
     "board": "greenhouse:coinbase",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 165,
-    "lastJobCount": 219,
-    "avgJobs": 222
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 214,
+    "lastJobCount": 218,
+    "avgJobs": 221
   },
   "greenhouse:gitlab": {
     "board": "greenhouse:gitlab",
@@ -61,53 +61,53 @@
   },
   "greenhouse:mongodb": {
     "board": "greenhouse:mongodb",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 182,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 252,
     "lastJobCount": 449,
-    "avgJobs": 452
+    "avgJobs": 451
   },
   "greenhouse:brex": {
     "board": "greenhouse:brex",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 153,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 242,
     "lastJobCount": 283,
-    "avgJobs": 280
+    "avgJobs": 281
   },
   "greenhouse:pinterest": {
     "board": "greenhouse:pinterest",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 145,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 244,
     "lastJobCount": 127,
     "avgJobs": 128
   },
   "greenhouse:reddit": {
     "board": "greenhouse:reddit",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 147,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 294,
     "lastJobCount": 174,
     "avgJobs": 175
   },
   "greenhouse:robinhood": {
     "board": "greenhouse:robinhood",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 153,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 281,
     "lastJobCount": 216,
-    "avgJobs": 213
+    "avgJobs": 214
   },
   "greenhouse:cloudflare": {
     "board": "greenhouse:cloudflare",
@@ -121,23 +121,23 @@
   },
   "greenhouse:datadog": {
     "board": "greenhouse:datadog",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.188Z",
-    "lastLatencyMs": 61,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 72,
     "lastJobCount": 396,
     "avgJobs": 396
   },
   "greenhouse:twilio": {
     "board": "greenhouse:twilio",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 43,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 71,
     "lastJobCount": 107,
-    "avgJobs": 104
+    "avgJobs": 105
   },
   "greenhouse:figma": {
     "board": "greenhouse:figma",
@@ -151,51 +151,51 @@
   },
   "greenhouse:gusto": {
     "board": "greenhouse:gusto",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 80,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 57,
     "lastJobCount": 82,
     "avgJobs": 83
   },
   "greenhouse:asana": {
     "board": "greenhouse:asana",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 67,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 61,
     "lastJobCount": 114,
     "avgJobs": 115
   },
   "greenhouse:airbnb": {
     "board": "greenhouse:airbnb",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 63,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 59,
     "lastJobCount": 194,
-    "avgJobs": 188
+    "avgJobs": 190
   },
   "greenhouse:instacart": {
     "board": "greenhouse:instacart",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 60,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 56,
     "lastJobCount": 72,
-    "avgJobs": 82
+    "avgJobs": 79
   },
   "greenhouse:celonis": {
     "board": "greenhouse:celonis",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 58,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 66,
     "lastJobCount": 250,
     "avgJobs": 249
   },
@@ -211,101 +211,101 @@
   },
   "greenhouse:helsing": {
     "board": "greenhouse:helsing",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 49,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 62,
     "lastJobCount": 152,
     "avgJobs": 153
   },
   "greenhouse:intercom": {
     "board": "greenhouse:intercom",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 49,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 56,
     "lastJobCount": 158,
     "avgJobs": 157
   },
   "greenhouse:postman": {
     "board": "greenhouse:postman",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 45,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 48,
     "lastJobCount": 0,
     "avgJobs": 1
   },
   "greenhouse:dropbox": {
     "board": "greenhouse:dropbox",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 52,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 61,
     "lastJobCount": 80,
     "avgJobs": 79
   },
   "greenhouse:hightouch": {
     "board": "greenhouse:hightouch",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 40,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 57,
     "lastJobCount": 0,
     "avgJobs": 1
   },
   "greenhouse:astranis": {
     "board": "greenhouse:astranis",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 50,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 58,
     "lastJobCount": 141,
-    "avgJobs": 145
+    "avgJobs": 144
   },
   "greenhouse:lucidmotors": {
     "board": "greenhouse:lucidmotors",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 64,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 85,
     "lastJobCount": 611,
-    "avgJobs": 608
+    "avgJobs": 609
   },
   "greenhouse:redwoodmaterials": {
     "board": "greenhouse:redwoodmaterials",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 47,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 58,
     "lastJobCount": 83,
-    "avgJobs": 86
+    "avgJobs": 85
   },
   "greenhouse:inversionspace": {
     "board": "greenhouse:inversionspace",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 48,
+    "lastSuccess": "2026-12-22T10:49:54.174Z",
+    "lastLatencyMs": 59,
     "lastJobCount": 49,
     "avgJobs": 50
   },
   "lever:spotify": {
     "board": "lever:spotify",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 303,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 10821,
     "lastJobCount": 0,
     "avgJobs": 1
   },
@@ -321,31 +321,31 @@
   },
   "ashby:airwallex": {
     "board": "ashby:airwallex",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 620,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 467,
     "lastJobCount": 520,
-    "avgJobs": 522
+    "avgJobs": 521
   },
   "ashby:elevenlabs": {
     "board": "ashby:elevenlabs",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 126,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 75,
     "lastJobCount": 79,
-    "avgJobs": 85
+    "avgJobs": 83
   },
   "ashby:sierra": {
     "board": "ashby:sierra",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 196,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 197,
     "lastJobCount": 191,
     "avgJobs": 192
   },
@@ -361,13 +361,13 @@
   },
   "ashby:ramp": {
     "board": "ashby:ramp",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 235,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 147,
     "lastJobCount": 181,
-    "avgJobs": 183
+    "avgJobs": 182
   },
   "ashby:cursor": {
     "board": "ashby:cursor",
@@ -381,13 +381,13 @@
   },
   "ashby:snowflake": {
     "board": "ashby:snowflake",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 462,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 289,
     "lastJobCount": 397,
-    "avgJobs": 402
+    "avgJobs": 401
   },
   "ashby:supabase": {
     "board": "ashby:supabase",
@@ -401,33 +401,33 @@
   },
   "ashby:vanta": {
     "board": "ashby:vanta",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 81,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 63,
     "lastJobCount": 39,
     "avgJobs": 40
   },
   "ashby:harvey": {
     "board": "ashby:harvey",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 313,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 239,
     "lastJobCount": 320,
     "avgJobs": 321
   },
   "ashby:crusoe": {
     "board": "ashby:crusoe",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 310,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 279,
     "lastJobCount": 237,
-    "avgJobs": 244
+    "avgJobs": 242
   },
   "ashby:replit": {
     "board": "ashby:replit",
@@ -441,11 +441,11 @@
   },
   "ashby:docker": {
     "board": "ashby:docker",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 132,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 69,
     "lastJobCount": 28,
     "avgJobs": 29
   },
@@ -461,13 +461,13 @@
   },
   "linkedin:Full Stack Developer@Pune, India": {
     "board": "linkedin:Full Stack Developer@Pune, India",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 408,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 350,
     "lastJobCount": 10,
-    "avgJobs": 8
+    "avgJobs": 9
   },
   "linkedin:React Developer@Remote": {
     "board": "linkedin:React Developer@Remote",
@@ -481,13 +481,13 @@
   },
   "linkedin:Node.js Developer@India": {
     "board": "linkedin:Node.js Developer@India",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 446,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 302,
     "lastJobCount": 10,
-    "avgJobs": 7
+    "avgJobs": 8
   },
   "linkedin:TypeScript Developer@Remote": {
     "board": "linkedin:TypeScript Developer@Remote",
@@ -525,182 +525,182 @@
   },
   "watchlist:greenhouse:vercel": {
     "board": "watchlist:greenhouse:vercel",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 70,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 91,
     "lastJobCount": 81,
     "avgJobs": 81
   },
   "watchlist:ashby:linear": {
     "board": "watchlist:ashby:linear",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 24,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 26,
     "lastJobCount": 33,
     "avgJobs": 32
   },
   "watchlist:ashby:notion": {
     "board": "watchlist:ashby:notion",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 225,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 84,
     "lastJobCount": 176,
-    "avgJobs": 173
+    "avgJobs": 174
   },
   "watchlist:ashby:supabase": {
     "board": "watchlist:ashby:supabase",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 137,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 75,
     "lastJobCount": 84,
     "avgJobs": 83
   },
   "watchlist:ashby:posthog": {
     "board": "watchlist:ashby:posthog",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 31,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 33,
     "lastJobCount": 6,
     "avgJobs": 6
   },
   "watchlist:greenhouse:anthropic": {
     "board": "watchlist:greenhouse:anthropic",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 108,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 71,
     "lastJobCount": 732,
-    "avgJobs": 726
+    "avgJobs": 728
   },
   "watchlist:ashby:perplexity": {
     "board": "watchlist:ashby:perplexity",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 54,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 57,
     "lastJobCount": 151,
     "avgJobs": 151
   },
   "watchlist:ashby:cursor": {
     "board": "watchlist:ashby:cursor",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 12,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 16,
     "lastJobCount": 0,
     "avgJobs": 1
   },
   "watchlist:ashby:replit": {
     "board": "watchlist:ashby:replit",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 78,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 34,
     "lastJobCount": 33,
     "avgJobs": 34
   },
   "watchlist:greenhouse:databricks": {
     "board": "watchlist:greenhouse:databricks",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 81,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 74,
     "lastJobCount": 727,
-    "avgJobs": 744
+    "avgJobs": 739
   },
   "watchlist:greenhouse:figma": {
     "board": "watchlist:greenhouse:figma",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 56,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 63,
     "lastJobCount": 152,
     "avgJobs": 153
   },
   "watchlist:greenhouse:gitlab": {
     "board": "watchlist:greenhouse:gitlab",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 52,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 61,
     "lastJobCount": 230,
     "avgJobs": 230
   },
   "watchlist:ashby:plane": {
     "board": "watchlist:ashby:plane",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 39,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 67,
     "lastJobCount": 37,
     "avgJobs": 36
   },
   "watchlist:ashby:openai": {
     "board": "watchlist:ashby:openai",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 324,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 338,
     "lastJobCount": 893,
-    "avgJobs": 901
+    "avgJobs": 899
   },
   "watchlist:greenhouse:cloudflare": {
     "board": "watchlist:greenhouse:cloudflare",
-    "success": 156,
+    "success": 157,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 64,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 69,
     "lastJobCount": 557,
-    "avgJobs": 559
+    "avgJobs": 558
   },
   "linkedin:React Developer@Pune, India": {
     "board": "linkedin:React Developer@Pune, India",
-    "success": 153,
+    "success": 154,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 366,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 340,
     "lastJobCount": 10,
-    "avgJobs": 8
+    "avgJobs": 9
   },
   "linkedin:TypeScript Developer@Pune, India": {
     "board": "linkedin:TypeScript Developer@Pune, India",
-    "success": 153,
+    "success": 154,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.189Z",
-    "lastLatencyMs": 493,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 389,
     "lastJobCount": 10,
-    "avgJobs": 8
+    "avgJobs": 9
   },
   "linkedin:Junior Developer@Pune, India": {
     "board": "linkedin:Junior Developer@Pune, India",
-    "success": 153,
+    "success": 154,
     "fail": 0,
     "consecutiveFails": 0,
-    "lastSuccess": "2026-12-22T10:39:58.190Z",
-    "lastLatencyMs": 389,
+    "lastSuccess": "2026-12-22T10:49:54.175Z",
+    "lastLatencyMs": 599,
     "lastJobCount": 10,
-    "avgJobs": 8
+    "avgJobs": 9
   }
 }
